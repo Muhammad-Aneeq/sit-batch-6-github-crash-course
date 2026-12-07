@@ -5,13 +5,13 @@
 }
 
 :root {
-  --bg: #071a2f;
+  --bg: #071a12;
   --card: rgba(255, 255, 255, 0.08);
   --border: rgba(255, 255, 255, 0.15);
-  --text: #f2f7ff;
-  --muted: #b3c7e6;
-  --primary: #3b82f6;
-  --primary-2: #22d3ee;
+  --text: #f2fff8;
+  --muted: #b7d6c6;
+  --primary: #4ade80;
+  --primary-2: #a7f3d0;
   --correct: #22c55e;
   --wrong: #ef4444;
 }
@@ -24,7 +24,7 @@ body {
   justify-content: center;
   padding: 20px 16px;
   color: var(--text);
-  background: linear-gradient(135deg, #071a2f, #0f2f5e, #0a2342);
+  background: linear-gradient(135deg, #071a12, #123524, #0a2618);
   overflow-x: hidden;
 }
 
@@ -111,11 +111,11 @@ h1 {
 .btn.primary {
   color: #fff;
   background: linear-gradient(90deg, var(--primary), var(--primary-2));
-  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.4);
+  box-shadow: 0 8px 24px rgba(74, 222, 128, 0.4);
 }
 .btn.primary:hover:not(:disabled) {
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.55);
+  box-shadow: 0 12px 30px rgba(74, 222, 128, 0.55);
 }
 .btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
@@ -175,7 +175,7 @@ h1 {
   transition: background 0.2s, border-color 0.2s, transform 0.2s;
 }
 .option:hover:not(:disabled) {
-  background: rgba(59, 130, 246, 0.18);
+  background: rgba(74, 222, 128, 0.18);
   border-color: var(--primary);
   transform: translateX(4px);
 }
@@ -222,7 +222,7 @@ h1 {
   justify-content: center;
   padding-top: 42px;
   background:
-    radial-gradient(closest-side, #102a4a 82%, transparent 83%),
+    radial-gradient(closest-side, #123524 82%, transparent 83%),
     conic-gradient(var(--primary-2) var(--pct, 0%), rgba(255, 255, 255, 0.1) 0);
 }
 #final-score { font-size: 48px; font-weight: 700; }
